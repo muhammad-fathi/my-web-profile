@@ -29,7 +29,7 @@
         <p>Please fill in the form below to send a message or inquiry.</p>
 
 
-        <form action="#" method="post">
+        <form id="contactForm" action="#" method="post" novalidate>
             <label for="fullname">Full Name:</label>
             <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
             
@@ -49,12 +49,18 @@
             <button type="submit" class="btn-submit">Send Message</button>
             <button type="reset" class="btn-reset">Reset Form</button>
         </form>
+
+        <!-- Confirmation or error message will appear here -->
+         <div id="formMessage" role="status"></div>
      </section>
 
      <!-- 3. FOOTER -->
       <footer>
         <p>&copy; 2026 Muhammad Fathi. All Rights Reserved.</p>
       </footer>
+
+      <!-- Link to External JavaScript -->
+        <script src="script.js"></script>
 
 </body>
 </html>
